@@ -1,0 +1,29 @@
+:root {
+  /* Tema terang: kartu putih di atas halaman abu biru, canvas sedikit lebih gelap. */
+  --app-bg: #e8eff2;
+  --surface-soft: #dce9ed;
+  --surface: #ffffff;
+  --surface-raised: #f0f5f7;
+  --border: #c2d1d8;
+  --border-strong: #94afba;
+
+  --text-primary: #102832;
+  --text-secondary: #3c5865;
+  --text-muted: #4e6a76;
+
+  --cyan: #0e7c93;
+  --cyan-strong: #0b6b82;
+  --amber: #8f5606;
+  --purple: #6d3fc7;
+  --red: #c0392b;
+  --green: #16794c;
+
+  --shadow: 0 12px 32px rgba(15, 43, 55, 0.08);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  --font-sans: Inter, 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system,
+    sans-serif;
+  --font-serif: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+}
